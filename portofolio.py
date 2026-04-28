@@ -10,7 +10,7 @@ page = st.sidebar.radio("Navigation", [
 
 # ---------------- ACCUEIL ----------------
 if page == "Accueil":
-     col1 = st.columns([1, 2])
+     col1 = st.columns([1])
 
     with col1:
         st.title("Bonjour, je suis Assane Cissé")
@@ -19,10 +19,10 @@ if page == "Accueil":
 
     st.write("---")
 
-    col3, col4, col5 = st.columns(3)
-    col3.metric("Projets", "2+")
-    col4.metric("Compétences", "8+")
-    col5.metric("Motivation", "100%")
+    col2, col3, col4 = st.columns(2)
+    col2.metric("Projets", "2+")
+    col3.metric("Compétences", "8+")
+    col4.metric("Motivation", "100%")
 
 # ---------------- A PROPOS ----------------
 elif page == "À propos":
