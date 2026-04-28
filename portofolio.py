@@ -10,12 +10,9 @@ page = st.sidebar.radio("Navigation", [
 
 # ---------------- ACCUEIL ----------------
 if page == "Accueil":
-    col1, col2 = st.columns([1, 2])
+     col1 = st.columns([1, 2])
 
     with col1:
-        st.image("photo.jpeg", width=500)
-
-    with col2:
         st.title("Bonjour, je suis Assane Cissé")
         st.subheader("Technicien supérieur en Géomatique | SIG | Télédétection")
         st.write("Passionné par la cartographie numérique et l’analyse spatiale.")
